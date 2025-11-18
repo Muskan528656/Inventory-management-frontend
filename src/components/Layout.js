@@ -76,7 +76,7 @@ const Layout = () => {
           <div className="flex h-16 items-center justify-between px-4 border-b border-gray-200">
             <div className="flex items-center">
               <Store className="h-8 w-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Plywood Inventory</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">Ibirds Inventory</span>
             </div>
             <div className="flex items-center space-x-3">
               <div className="flex items-center space-x-2">
@@ -125,7 +125,7 @@ const Layout = () => {
           <div className="flex h-16 items-center justify-between px-4 border-b border-gray-200">
             <div className="flex items-center">
               <Store className="h-8 w-8 text-primary-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">Plywood Inventory</span>
+              <span className="ml-2 text-xl font-bold text-gray-900">Ibirds Inventory</span>
             </div>
             <div className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center">

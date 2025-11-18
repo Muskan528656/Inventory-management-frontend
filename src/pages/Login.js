@@ -68,9 +68,9 @@ const Login = () => {
             </div>
           </div>
           <h2 className="text-4xl font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
-Plywood Inventory          </h2>
+Ibirds Inventory          </h2>
           <p className="text-gray-300 text-lg">
-          Welcome to Plywood Inventory Management System</p>
+          Welcome to Ibirds Inventory Management System</p>
         </div>
 
         {/* Login Form */}
